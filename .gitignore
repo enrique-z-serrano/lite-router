@@ -1,0 +1,9 @@
+# enrique-z-serrano/lite-router
+dist/
+.vscode/
+.env.*.local
+*.log
+.pytest_cache/
+.idea/
+*.tar.gz
+.env
